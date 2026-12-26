@@ -112,22 +112,117 @@
 # r.display()
 
 # #2
+# class person():
+#     def __init__(self):
+#           self.name=input("enter name:")
+#           self.age=int(input("enter age:"))
+#     def display_person(self):
+#          print("name:",self.name) 
+#          print("age:",self.age)
 
-class learn():
-    def __init__(self,a,b):
-        print("hii")
-        self.name=a
-        self.roll=b
-        print("name:",self.name)
-        print("roll:",self.roll)
+# class employee(person):
+#       def __init__(self):
+#            super().__init__()
+#            self.id=input("enter employee id:")
+#            self.dep=input("enter department:")
+#       def display_employee(self):
+#            print("id:",self.id)
+#            print("department:",self.dep)
 
-    def info(self):
-        print("name",self.name)
-        print("roll",self.roll)
+# class salary(employee):
+#      def __init__(self):
+#           super().__init__()
+#           self.bsalary=int(input("enter basic salary:"))
+#           self.bonus=self.bsalary*10/100
+#           self.total=self.bsalary+self.bonus
+#      def display_total(self):
+#           print("basic salary:",self.bsalary)
+#           print("bonus:",self.bonus)
+#           print("total:",self.total)
+
+# s=salary()
+# s.display_person()
+# s.display_employee()
+# s.display_total()
+
+# #3
+# class customer():
+#      def __init__(self):
+#           self.name=input("enter customer name:")
+#           self.id=input("enter customer id:")
+#      def display_customer(self):
+#           print(self.name)
+#           print(self.id)
+
+# class product(customer):
+#       def __init__(self):
+#            super().__init__()
+#            self.pname=input("enter product name:")
+#            self.price=int(input("enter product price:"))
+#       def display_product(self):
+#            print(self.pname)
+#            print(self.price)
+
+# class order(product):
+#       def __init__(self):
+#                 super().__init__()
+#                 self.quantity=int(input("enter quantity"))
+#                 self.total=self.price*self.quantity
+#       def display_order(self):
+#            print(self.quantity)
+#            print(self.total)
+
+# class payment(order):
+#       def __init__(self):
+#                 super().__init__()
+#                 self.dis=self.total*10/100
+#                 self.final=self.total-self.dis
+#       def display_payment(self):
+#             print(self.dis)
+#             print(self.final)
+
+# p=payment()
+# p.display_customer()
+# p.display_product()
+# p.display_order()
+# p.display_payment()
+
+# #multiple
+#1
+class student():
+     def __init__(self):
+          self.name=input("enter name:")
+          self.roll=int(input("enter roll no.:"))
+          self.m1=int(input("enter marks1:"))
+          self.m2=int(input("enter marks2:"))
+          self.m3=int(input("enter marks3:"))
+class sport():
+     def __init__(self):
+          self.sname=input("enter sport name:")
+          self.smarks=int(input("enter sports marks:"))
+class result(student,sport):
+     def __init__(self):
+          student.__init__(self)
+          sport.__init__(self)
+          self.atotal=self.m1+self.m2+self.m3
+          self.gtotal=self.atotal+self.smarks
+     def display(self):
+          print(self.atotal)
+          print(self.gtotal)
+r=result()
+r.display()
+     
+     
+
+           
+     
+                    
+          
+     
+     
 
 
-a=learn("ruhi",21)
-a.info()
+
 
 
              
