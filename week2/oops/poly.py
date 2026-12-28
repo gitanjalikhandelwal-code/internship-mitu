@@ -1,77 +1,77 @@
-# #1
-# class animal:
-#     def sound(self):
-#         print("animal makes sound")
+#1
+class animal:
+    def sound(self):
+        print("animal makes sound")
 
-# class dog(animal):
-#     def sound(self):
-#         print("dog barks")
+class dog(animal):
+    def sound(self):
+        print("dog barks")
 
-# class cat(animal):
-#     def sound(self):
-#         print("cat mow")
+class cat(animal):
+    def sound(self):
+        print("cat mow")
 
-# a=animal()
-# d=dog()
-# c=cat()
+a=animal()
+d=dog()
+c=cat()
 
-# a.sound()
-# d.sound()
-# c.sound()
+a.sound()
+d.sound()
+c.sound()
 
-# #2
-# class vehicle:
-#     def start(self):
-#         print("vehicle is starting")
+#2
+class vehicle:
+    def start(self):
+        print("vehicle is starting")
 
-# class car(vehicle):
-#     def start(self):
-#         print("car starts with key")
+class car(vehicle):
+    def start(self):
+        print("car starts with key")
 
-# class bike(vehicle):
-#     def start(self):
-#         print("bike starts with button")
+class bike(vehicle):
+    def start(self):
+        print("bike starts with button")
 
-# v=vehicle()
-# c=car()
-# b=bike()
+v=vehicle()
+c=car()
+b=bike()
 
-# v.start()
-# c.start()
-# b.start()
+v.start()
+c.start()
+b.start()
 
-# #3
-# class employee:
-#     def __init__(self):
-#         self.name=input("enter emp name:")
-#         self.sal=int(input("basic salary:"))
-#     def calculate_salary(self):
-#         print(self.name)
-#         print(self.sal)
+#3
+class employee:
+    def __init__(self):
+        self.name=input("enter emp name:")
+        self.sal=int(input("basic salary:"))
+    def calculate_salary(self):
+        print(self.name)
+        print(self.sal)
 
-# class manager(employee):
-#     def __init__(self):
-#         super().__init__()
-#         self.mbonus=self.sal*20/100
-#     def calculate_salary(self):
-#             print("manager bonus",self.mbonus)
+class manager(employee):
+    def __init__(self):
+        super().__init__()
+        self.mbonus=self.sal*20/100
+    def calculate_salary(self):
+            print("manager bonus",self.mbonus)
 
-# class developer(employee):
-#     def __init__(self):
-#             super().__init__()
-#             self.dbonus=self.sal*10/100
-#     def calculate_salary(self):
-#         print("developer bonus",self.dbonus)
+class developer(employee):
+    def __init__(self):
+            super().__init__()
+            self.dbonus=self.sal*10/100
+    def calculate_salary(self):
+        print("developer bonus",self.dbonus)
 
-# e=employee()
-# m=manager()
-# d=developer()
+e=employee()
+m=manager()
+d=developer()
 
-# e.calculate_salary()
-# m.calculate_salary()
-# d.calculate_salary()
+e.calculate_salary()
+m.calculate_salary()
+d.calculate_salary()
 
-# #4
+#4
 class payment:
     def __init__(self):
         self.name=input("enter name:")
